@@ -173,6 +173,7 @@ from ._foreach_tanh import _foreach_tanh as _foreach_tanh
 from ._foreach_tanh_ import _foreach_tanh_ as _foreach_tanh_
 from ._foreach_trunc import _foreach_trunc as _foreach_trunc
 from ._foreach_trunc_ import _foreach_trunc_ as _foreach_trunc_
+from ._fused_rms_norm import _fused_rms_norm as _fused_rms_norm
 from ._fused_rms_norm_backward import (
     _fused_rms_norm_backward as _fused_rms_norm_backward,
 )
@@ -407,6 +408,10 @@ from .special_shifted_chebyshev_polynomial_v import (
     special_shifted_chebyshev_polynomial_v,
 )
 from .split_with_sizes_copy import split_with_sizes_copy
+from .swiglu import swiglu as swiglu
+from .swiglu import (
+    try_swiglu_with_activation_rounding_ as try_swiglu_with_activation_rounding_,
+)
 from .thnn_fused_gru_cell_backward import (
     _thnn_fused_gru_cell_backward,
     _thnn_fused_gru_cell_backward_out,
